@@ -1,0 +1,26 @@
+# --- ESTÁGIO 1: Build (Maven + JDK) ---
+FROM maven:3.9.6-eclipse-temurin-25 AS builder 
+# (Nota: Usando JDK 21 pois o 25 ainda é experimental em imagens oficiais Maven)
+
+WORKDIR /build
+COPY . .
+# Gera um "Fat JAR" (com todas as dependências)
+RUN mvn clean package -DskipTests
+
+# --- ESTÁGIO 2: Runtime (JRE Mínimo) ---
+# Usamos o Alpine com JRE para ser o mais leve possível no modo tradicional
+FROM eclipse-temurin:25_36-jre-alpine
+
+# Requisito de segurança: Usuário não-root
+RUN addgroup -S appgroup && adduser -S appuser -G appgroup
+USER appuser
+
+WORKDIR /app
+
+# Copia o JAR gerado 
+COPY --from=builder /build/target/*.jar app.jar
+
+EXPOSE 8080
+
+# O comando de inicialização usa a JVM
+ENTRYPOINT ["java", "-jar", "app.jar"]
