@@ -1,4 +1,4 @@
-package org.example.domain;
+package org.example.c.domain;
 
 import java.nio.charset.StandardCharsets;
 import java.util.Base64;

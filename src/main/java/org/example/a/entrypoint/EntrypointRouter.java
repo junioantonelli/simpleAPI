@@ -1,5 +1,6 @@
-package org.example.entrypoint;
+package org.example.a.entrypoint;
 
+import org.example.b.application.configs.MonitoringServer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import reactor.netty.DisposableServer;
@@ -24,9 +25,9 @@ public class EntrypointRouter {
     }
 
     public void startServer() {
-       this.runningServer = server.bindNow();
-
-       this.runningServer.onDispose().block();
+        this.runningServer = server.bindNow();
+        this.runningServer.onDispose().block();
+        MonitoringServer.start();
     }
 
     public void stopServer() {

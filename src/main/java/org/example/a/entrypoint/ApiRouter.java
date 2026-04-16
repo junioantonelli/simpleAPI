@@ -1,4 +1,4 @@
-package org.example.entrypoint;
+package org.example.a.entrypoint;
 
 import reactor.netty.http.server.HttpServerRoutes;
 

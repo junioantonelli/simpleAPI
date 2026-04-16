@@ -1,0 +1,9 @@
+livenessProbe:
+  httpGet:
+    path: /health
+    port: 8081
+  initialDelaySeconds: 1
+readinessProbe:
+  httpGet:
+    path: /health
+    port: 8081

@@ -1,8 +1,8 @@
-package org.example.entrypoint;
+package org.example.a.entrypoint;
 
-import org.example.application.ProcessMessageUseCase;
-import org.example.entrypoint.routes.EchoRoute;
-import org.example.entrypoint.routes.GreetRoute;
+import org.example.b.application.use.cases.ProcessMessageUseCase;
+import org.example.a.entrypoint.routes.EchoRoute;
+import org.example.a.entrypoint.routes.GreetRoute;
 import org.jspecify.annotations.NonNull;
 
 public class ServerFactory {

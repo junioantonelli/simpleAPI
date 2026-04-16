@@ -1,0 +1,16 @@
+[
+  {
+    "name": "org.example.b.application.configs.LogbackConfig",
+    "allDeclaredConstructors": true,
+    "allPublicConstructors": true,
+    "methods": [ { "name": "<init>", "parameterTypes": [] } ]
+  },
+  {
+    "resources": {
+      "includes": [
+        {"pattern": "banner.txt"},
+        {"pattern": "META-INF/services/ch.qos.logback.classic.spi.Configurator"}
+      ]
+    }
+  }
+]

@@ -12,12 +12,11 @@ RUN chmod +x mvnw && ./mvnw dependency:go-offline
 
 COPY src src
 
-# Usamos flags que forçam o link estático total.
-# Isso gera um binário que NÃO precisa de nenhuma .so no destino.
+
 RUN ./mvnw -Pnative native:compile -DskipTests \
     -Dnative.buildArgs="--static --libc=glibc"
 
-# --- ESTÁGIO 2: Imagem Final (Alpine) ---
+# --- ESTÁGIO 2: Imagem Final ---
 FROM debian:stable-slim
 
 

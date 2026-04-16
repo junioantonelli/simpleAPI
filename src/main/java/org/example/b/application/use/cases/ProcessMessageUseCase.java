@@ -1,6 +1,6 @@
-package org.example.application;
+package org.example.b.application.use.cases;
 
-import org.example.domain.UserMessage;
+import org.example.c.domain.UserMessage;
 import reactor.core.publisher.Mono;
 
 public class ProcessMessageUseCase {

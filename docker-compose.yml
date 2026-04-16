@@ -2,19 +2,18 @@ services:
   simple_api:
     build:
       context: .
-      dockerfile: DockerfileNative
-    image: simple_api:local
-    container_name: simpleAPI-container
+      dockerfile: Dockerfile
+    image: simple_api_image:local
+    container_name: simple_api_container
     ports:
       - "8080:8080"
-    # Como a imagem distroless é muito restrita, definimos limites para simular o EKS
+    # limites para simular o EKS
     deploy:
       resources:
         limits:
           memory: 128M
           cpus: '0.5'
     healthcheck:
-      # Nota: Distroless não tem 'curl', o teste de health depende do seu framework
       test: ["CMD", "./simpleAPI", "-Dcheck-health=true"] # Apenas exemplo
       interval: 30s
       timeout: 10s

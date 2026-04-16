@@ -1,8 +1,8 @@
-package org.example.entrypoint.routes;
+package org.example.a.entrypoint.routes;
 
 import io.netty.handler.codec.http.HttpResponseStatus;
-import org.example.application.ProcessMessageUseCase;
-import org.example.entrypoint.ApiRouter;
+import org.example.b.application.use.cases.ProcessMessageUseCase;
+import org.example.a.entrypoint.ApiRouter;
 import reactor.netty.http.server.HttpServerRoutes;
 
 public class EchoRoute implements ApiRouter {

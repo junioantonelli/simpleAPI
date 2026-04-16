@@ -1,10 +1,9 @@
-package org.example.entrypoint.routes;
+package org.example.a.entrypoint.routes;
 
-import org.example.application.ProcessMessageUseCase;
-import org.example.entrypoint.ApiRouter;
+import org.example.b.application.use.cases.ProcessMessageUseCase;
+import org.example.a.entrypoint.ApiRouter;
 import reactor.netty.http.server.HttpServerRoutes;
 
-import java.nio.charset.StandardCharsets;
 import java.util.Objects;
 
 public class GreetRoute implements ApiRouter {

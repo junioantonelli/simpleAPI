@@ -68,12 +68,6 @@
             <configuration>
                 <imageName>simpleAPI</imageName>
                 <mainClass>org.example.Main</mainClass>
-
-                <buildArgs>
-                    <!-- Isso garante que o Logback encontre o arquivo XML dentro do executável -->
-                    <buildArg>-H:IncludeResources=logback.xml</buildArg>
-                </buildArgs>
-
             </configuration>
         </plugin>
     </plugins>
