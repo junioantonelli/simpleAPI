@@ -1,7 +1,7 @@
-package org.example.a.entrypoint.routes;
+package org.example.a.adapters.in.routes;
 
 import org.example.b.application.use.cases.ProcessMessageUseCase;
-import org.example.a.entrypoint.ApiRouter;
+import org.example.a.adapters.in.ApiRouter;
 import reactor.netty.http.server.HttpServerRoutes;
 
 import java.util.Objects;

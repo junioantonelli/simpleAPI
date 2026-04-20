@@ -1,6 +1,6 @@
 package org.example;
 
-import org.example.a.entrypoint.ServerFactory;
+import org.example.a.adapters.in.ServerFactory;
 import org.example.b.application.configs.Banner;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

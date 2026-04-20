@@ -1,4 +1,4 @@
-package org.example.a.entrypoint;
+package org.example.a.adapters.in;
 
 import org.example.b.application.configs.MonitoringServer;
 import org.slf4j.Logger;

@@ -19,7 +19,7 @@
             <dependency>
                 <groupId>io.projectreactor</groupId>
                 <artifactId>reactor-bom</artifactId>
-                <version>2024.0.0</version>
+                <version>2024.0.17</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -45,6 +45,15 @@
             <artifactId>logback-classic</artifactId>
             <version>1.5.32</version>
         </dependency>
+
+        <dependency>
+            <groupId>io.netty</groupId>
+            <artifactId>netty-resolver-dns-native-macos</artifactId>
+            <classifier>osx-aarch_64</classifier> <!-- Troque para osx-x86_64 se for Intel -->
+            <scope>runtime</scope>
+            <version>4.2.12.Final</version>
+        </dependency>
+
     </dependencies>
 
 <build>
@@ -68,6 +77,9 @@
             <configuration>
                 <imageName>simpleAPI</imageName>
                 <mainClass>org.example.Main</mainClass>
+                <buildArgs>
+                    <buildArg>enable-native-access=ALL-UNNAMED</buildArg>
+                </buildArgs>
             </configuration>
         </plugin>
     </plugins>
