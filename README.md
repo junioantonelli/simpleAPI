@@ -30,6 +30,11 @@ Retorna exatamente o payload recebido.
 * **Método:** `POST`
 * **Body:** Plain Text em **Base64**.
 
+### 3. CEP (GET)
+Retorna informacoes sobre o cep informado.
+* **URL:** `/cep/{cep}`
+* **Método:** `GET`
+* **Body:** Informa o endereço do CEP.
 ---
 
 ## 🩺 Monitoramento (Observability)
