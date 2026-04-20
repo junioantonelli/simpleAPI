@@ -31,6 +31,6 @@ public class CEPClient {
                 .baseUrl(BASE_URL)
                 .get().uri(MessageFormat.format(CEP_URI,cep)).responseContent().aggregate().asString()
                 .doOnError(e -> System.err.println("Erro ao buscar CEP: " + e.getMessage()))
-                .onErrorResume(e -> Mono.just("{\"error\": \"CEP não encontrado ou API fora do ar\"}"));
+                .onErrorResume(_ -> Mono.just("{\"error\": \"CEP não encontrado ou API fora do ar\"}"));
     }
 }

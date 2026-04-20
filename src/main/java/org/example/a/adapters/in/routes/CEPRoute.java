@@ -1,9 +1,7 @@
 package org.example.a.adapters.in.routes;
 
-import io.netty.handler.codec.http.HttpResponseStatus;
 import org.example.a.adapters.in.ApiRouter;
 import org.example.b.application.use.cases.CEPUseCase;
-import org.example.b.application.use.cases.ProcessMessageUseCase;
 import reactor.netty.http.server.HttpServerRoutes;
 
 public class CEPRoute implements ApiRouter {
